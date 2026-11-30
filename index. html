@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desain Perangkat Pembelajaran PAI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f2;
+    color: #333;
+}
+
+header {
+    background: #145c45;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+nav {
+    background: #0c4232;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #145c45;
+}
+
+footer {
+    background: #145c45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>DESAIN PERANGKAT PEMBELAJARAN PAI</h1>
+<p>Materi Fikih Kelas VII MTs</p>
+<p>Pengertian dan Macam-Macam Thaharah</p>
+</header>
+
+<nav>
+<a href="#beranda">Beranda</a>
+<a href="#tujuan">Tujuan</a>
+<a href="#materi">Materi</a>
+<a href="#modul">Modul Ajar</a>
+<a href="#lkpd">LKPD</a>
+<a href="#asesmen">Asesmen</a>
+</nav>
+
+<section id="beranda">
+<h2>Selamat Datang</h2>
+<p>Website ini merupakan media pembelajaran Fikih berbasis teknologi informasi yang membahas tentang Pengertian dan Macam-Macam Thaharah untuk murid kelas VII MTs.</p>
+</section>
+
+<section id="tujuan">
+<h2>Tujuan Pembelajaran</h2>
+<p>1. Murid mampu menjelaskan pengertian thaharah.</p>
+<p>2. Murid mampu mengidentifikasi macam-macam thaharah.</p>
+<p>3. Murid mampu membedakan hadas dan najis.</p>
+<p>4. Murid mampu menerapkan thaharah dalam kehidupan sehari-hari.</p>
+</section>
+
+<section id="materi">
+<h2>Materi Pembelajaran</h2>
+<h3>A. Pengertian Thaharah</h3>
+<p>Thaharah adalah bersuci dari hadas dan najis agar seseorang dapat melaksanakan ibadah sesuai ketentuan Islam.</p>
+
+<h3>B. Macam-Macam Thaharah</h3>
+<p>Thaharah meliputi bersuci dari hadas dan bersuci dari najis.</p>
+<p>Hadas terdiri dari hadas kecil dan hadas besar.</p>
+<p>Najis terdiri dari najis ringan, sedang, dan berat.</p>
+</section>
+
+<section id="modul">
+<h2>Modul Ajar</h2>
+<p>Model Pembelajaran: Problem Based Learning (PBL).</p>
+<p>Metode: Penjelasan, tanya jawab, diskusi, dan penugasan.</p>
+</section>
+
+<section id="lkpd">
+<h2>Lembar Kerja Peserta Didik (LKPD)</h2>
+<p>Diskusikan bersama kelompokmu tentang perbedaan hadas dan najis serta cara menyucikannya.</p>
+</section>
+
+<section id="asesmen">
+<h2>Asesmen Pembelajaran</h2>
+<p>Penilaian dilakukan melalui pengamatan, hasil diskusi, dan kuis interaktif menggunakan Wayground.</p>
+</section>
+
+<footer>
+<p>Desain Perangkat Pembelajaran PAI Berbasis IT</p>
+<p>Materi Fikih Kelas VII MTs</p>
+</footer>
+
+</body>
+</html>
